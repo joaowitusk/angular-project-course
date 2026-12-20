@@ -11,6 +11,6 @@ import { DUMMY_USERS } from '../dummy-users';
 export class TasksComponent {
 
   // @Input ({required: true}) id!: string;
-  @Input ({required: true}) name!: string;
+  @Input() name?: string;
 
 }
