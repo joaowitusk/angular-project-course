@@ -1,15 +1,9 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
-import { DUMMY_USERS } from '../dummy-users';
-import { TaskComponent } from './task/task.component';
-import { NewtaskComponent } from './new-task/new-task.component';
-import { NewTaskData } from './task/task.model';
 import { TasksService } from './tasks.service';
 
 
 @Component({
   selector: 'app-tasks',
-  standalone: true,
-  imports: [TaskComponent, NewtaskComponent],
   templateUrl: './tasks.component.html',
   styleUrl: './tasks.component.css'
 })
